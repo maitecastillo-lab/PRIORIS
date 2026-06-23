@@ -1,4 +1,4 @@
-#PRIORIS
+# PRIORIS
 Aplicación de gestión de tareas y hábitos organizada por categorias, con prioridades, colores y recordatorios configurables a la hora deseada.
 
 - Prioris permite organizar tareas dentro de categorías personalizadas (cada una con su propio color).
